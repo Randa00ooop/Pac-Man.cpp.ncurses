@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700;900&family=Spectral:ital,wght@0,450;0,600;0,700;1,450&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Mysteria Majica", "Cinzel Decorative", "Cinzel", "Spectral", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #1f3b2c;
+}
+
+/* Drifting 3D Fog/Mist animations for cinematic game start overlay */
+@keyframes driftMistOne {
+  0% {
+    transform: translate(-10%, -5%) scale(1.1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate(12%, 8%) scale(1.3);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(-10%, -5%) scale(1.1);
+    opacity: 0.22;
+  }
+}
+
+@keyframes driftMistTwo {
+  0% {
+    transform: translate(15%, 10%) scale(1.25);
+    opacity: 0.15;
+  }
+  50% {
+    transform: translate(-12%, -8%) scale(1.05);
+    opacity: 0.38;
+  }
+  100% {
+    transform: translate(15%, 10%) scale(1.25);
+    opacity: 0.15;
+  }
+}
+
+.animate-fog-1 {
+  animation: driftMistOne 22s ease-in-out infinite;
+}
+
+.animate-fog-2 {
+  animation: driftMistTwo 18s ease-in-out infinite;
+}
+
+/* Static, high-fidelity menu background to guarantee absolute paths work perfectly in Electron and EXE */
+.temple-menu-bg {
+  background-image: linear-gradient(rgba(10, 25, 15, 0.40), rgba(8, 15, 8, 0.65)), url('./assets/images/dark_temple_bk_1779708790298.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #030e04;
+}
+
+
